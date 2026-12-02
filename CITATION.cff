@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite the article below."
+title: "ddv2sfca: Data-driven, area-specific V2SFCA"
+type: software
+authors:
+  - family-names: Li
+    given-names: Hanqi
+license: MIT
+repository-code: "https://github.com/Hanqi1010/ddv2sfca"
+preferred-citation:
+  type: article
+  title: "Measuring maternal healthcare accessibility in Florida by a data-driven extension of V2SFCA"
+  authors:
+    - family-names: Li
+      given-names: Hanqi
+    - family-names: Wang
+      given-names: Fahui
+    - family-names: Zhang
+      given-names: Ran
+    - family-names: Qin
+      given-names: Andy
+    - family-names: Javan
+      given-names: Emily
+    - family-names: Reddy
+      given-names: Rajesh
+    - family-names: Harper
+      given-names: Lorie
+    - family-names: Hung
+      given-names: Peiyin
+    - family-names: Kang
+      given-names: Yuhao
+  journal: "Health & Place"
+  volume: 98
+  start: 103608
+  year: 2026
+  doi: 10.1016/j.healthplace.2026.103608

@@ -1,0 +1,5 @@
+area_type,function,beta,d_min,d0
+Metropolitan,lognormal,0.1965,1.92,95.18
+Micropolitan,normal,0.0008,6.20,173.83
+Small Town,normal,0.0017,11.52,164.25
+Rural,lognormal,0.1962,19.85,141.61

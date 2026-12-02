@@ -1,0 +1,301 @@
+unit_id,demand,area_type
+U001,211,Metropolitan
+U002,55,Rural
+U003,246,Metropolitan
+U004,356,Metropolitan
+U005,183,Metropolitan
+U006,225,Metropolitan
+U007,162,Micropolitan
+U008,29,Micropolitan
+U009,121,Micropolitan
+U010,186,Metropolitan
+U011,139,Metropolitan
+U012,260,Metropolitan
+U013,166,Micropolitan
+U014,76,Rural
+U015,206,Metropolitan
+U016,341,Metropolitan
+U017,340,Metropolitan
+U018,57,Small Town
+U019,42,Small Town
+U020,44,Small Town
+U021,334,Metropolitan
+U022,215,Metropolitan
+U023,130,Metropolitan
+U024,39,Micropolitan
+U025,91,Small Town
+U026,68,Micropolitan
+U027,260,Metropolitan
+U028,409,Metropolitan
+U029,114,Metropolitan
+U030,215,Metropolitan
+U031,41,Rural
+U032,266,Metropolitan
+U033,409,Metropolitan
+U034,113,Metropolitan
+U035,120,Micropolitan
+U036,368,Metropolitan
+U037,200,Metropolitan
+U038,205,Metropolitan
+U039,74,Small Town
+U040,261,Metropolitan
+U041,60,Rural
+U042,291,Metropolitan
+U043,135,Metropolitan
+U044,148,Micropolitan
+U045,108,Small Town
+U046,241,Metropolitan
+U047,104,Metropolitan
+U048,208,Metropolitan
+U049,242,Metropolitan
+U050,124,Metropolitan
+U051,38,Rural
+U052,44,Micropolitan
+U053,298,Metropolitan
+U054,239,Metropolitan
+U055,97,Metropolitan
+U056,262,Metropolitan
+U057,87,Micropolitan
+U058,117,Micropolitan
+U059,181,Metropolitan
+U060,147,Metropolitan
+U061,150,Metropolitan
+U062,168,Metropolitan
+U063,222,Metropolitan
+U064,237,Metropolitan
+U065,82,Micropolitan
+U066,178,Metropolitan
+U067,75,Micropolitan
+U068,771,Metropolitan
+U069,150,Metropolitan
+U070,166,Metropolitan
+U071,1142,Metropolitan
+U072,74,Small Town
+U073,45,Micropolitan
+U074,335,Metropolitan
+U075,140,Metropolitan
+U076,347,Metropolitan
+U077,198,Metropolitan
+U078,48,Small Town
+U079,492,Metropolitan
+U080,119,Micropolitan
+U081,146,Micropolitan
+U082,273,Metropolitan
+U083,176,Metropolitan
+U084,299,Metropolitan
+U085,403,Metropolitan
+U086,96,Micropolitan
+U087,222,Micropolitan
+U088,138,Micropolitan
+U089,245,Metropolitan
+U090,249,Metropolitan
+U091,236,Metropolitan
+U092,118,Metropolitan
+U093,210,Metropolitan
+U094,246,Metropolitan
+U095,73,Micropolitan
+U096,260,Metropolitan
+U097,222,Metropolitan
+U098,324,Metropolitan
+U099,306,Metropolitan
+U100,239,Metropolitan
+U101,111,Metropolitan
+U102,147,Small Town
+U103,205,Metropolitan
+U104,211,Metropolitan
+U105,185,Metropolitan
+U106,172,Metropolitan
+U107,476,Metropolitan
+U108,180,Micropolitan
+U109,112,Micropolitan
+U110,208,Metropolitan
+U111,300,Metropolitan
+U112,93,Micropolitan
+U113,200,Metropolitan
+U114,261,Metropolitan
+U115,72,Micropolitan
+U116,102,Micropolitan
+U117,66,Small Town
+U118,61,Rural
+U119,44,Small Town
+U120,128,Micropolitan
+U121,57,Micropolitan
+U122,68,Micropolitan
+U123,69,Micropolitan
+U124,129,Metropolitan
+U125,150,Micropolitan
+U126,136,Metropolitan
+U127,63,Micropolitan
+U128,169,Micropolitan
+U129,165,Metropolitan
+U130,82,Micropolitan
+U131,133,Metropolitan
+U132,68,Rural
+U133,336,Metropolitan
+U134,65,Rural
+U135,118,Micropolitan
+U136,47,Rural
+U137,69,Micropolitan
+U138,60,Micropolitan
+U139,419,Metropolitan
+U140,132,Micropolitan
+U141,156,Metropolitan
+U142,224,Metropolitan
+U143,189,Metropolitan
+U144,125,Metropolitan
+U145,98,Micropolitan
+U146,179,Metropolitan
+U147,28,Rural
+U148,29,Small Town
+U149,101,Metropolitan
+U150,183,Metropolitan
+U151,43,Rural
+U152,39,Small Town
+U153,305,Metropolitan
+U154,213,Metropolitan
+U155,80,Small Town
+U156,41,Rural
+U157,30,Rural
+U158,233,Metropolitan
+U159,117,Metropolitan
+U160,118,Micropolitan
+U161,138,Metropolitan
+U162,71,Rural
+U163,186,Metropolitan
+U164,153,Micropolitan
+U165,34,Small Town
+U166,157,Metropolitan
+U167,266,Metropolitan
+U168,81,Rural
+U169,138,Small Town
+U170,225,Metropolitan
+U171,551,Metropolitan
+U172,52,Small Town
+U173,381,Metropolitan
+U174,56,Micropolitan
+U175,271,Metropolitan
+U176,68,Metropolitan
+U177,34,Small Town
+U178,278,Metropolitan
+U179,114,Metropolitan
+U180,272,Metropolitan
+U181,142,Micropolitan
+U182,171,Metropolitan
+U183,136,Metropolitan
+U184,71,Micropolitan
+U185,136,Metropolitan
+U186,209,Metropolitan
+U187,232,Metropolitan
+U188,189,Metropolitan
+U189,208,Micropolitan
+U190,154,Metropolitan
+U191,120,Small Town
+U192,27,Rural
+U193,228,Metropolitan
+U194,397,Metropolitan
+U195,387,Metropolitan
+U196,178,Metropolitan
+U197,59,Rural
+U198,56,Rural
+U199,69,Micropolitan
+U200,299,Metropolitan
+U201,558,Metropolitan
+U202,279,Metropolitan
+U203,80,Small Town
+U204,308,Metropolitan
+U205,43,Micropolitan
+U206,57,Rural
+U207,132,Metropolitan
+U208,45,Small Town
+U209,648,Metropolitan
+U210,194,Metropolitan
+U211,62,Micropolitan
+U212,391,Metropolitan
+U213,137,Metropolitan
+U214,176,Metropolitan
+U215,112,Small Town
+U216,225,Metropolitan
+U217,101,Metropolitan
+U218,59,Rural
+U219,49,Small Town
+U220,194,Micropolitan
+U221,66,Micropolitan
+U222,372,Metropolitan
+U223,146,Small Town
+U224,59,Micropolitan
+U225,41,Rural
+U226,267,Metropolitan
+U227,143,Metropolitan
+U228,252,Metropolitan
+U229,197,Metropolitan
+U230,195,Metropolitan
+U231,225,Metropolitan
+U232,93,Micropolitan
+U233,239,Metropolitan
+U234,163,Metropolitan
+U235,167,Metropolitan
+U236,207,Metropolitan
+U237,59,Small Town
+U238,177,Metropolitan
+U239,71,Small Town
+U240,18,Rural
+U241,153,Metropolitan
+U242,191,Metropolitan
+U243,143,Metropolitan
+U244,497,Metropolitan
+U245,222,Metropolitan
+U246,98,Micropolitan
+U247,173,Metropolitan
+U248,218,Metropolitan
+U249,49,Micropolitan
+U250,83,Micropolitan
+U251,138,Metropolitan
+U252,39,Rural
+U253,25,Micropolitan
+U254,51,Micropolitan
+U255,457,Metropolitan
+U256,333,Metropolitan
+U257,425,Metropolitan
+U258,440,Metropolitan
+U259,308,Metropolitan
+U260,48,Small Town
+U261,131,Metropolitan
+U262,390,Metropolitan
+U263,227,Metropolitan
+U264,313,Micropolitan
+U265,183,Metropolitan
+U266,161,Small Town
+U267,203,Metropolitan
+U268,117,Small Town
+U269,140,Small Town
+U270,132,Metropolitan
+U271,173,Metropolitan
+U272,131,Metropolitan
+U273,119,Metropolitan
+U274,307,Metropolitan
+U275,41,Rural
+U276,226,Metropolitan
+U277,291,Metropolitan
+U278,18,Rural
+U279,86,Rural
+U280,185,Metropolitan
+U281,59,Rural
+U282,123,Micropolitan
+U283,437,Metropolitan
+U284,209,Metropolitan
+U285,76,Metropolitan
+U286,226,Metropolitan
+U287,243,Metropolitan
+U288,131,Metropolitan
+U289,237,Metropolitan
+U290,38,Rural
+U291,23,Rural
+U292,63,Rural
+U293,166,Metropolitan
+U294,180,Metropolitan
+U295,175,Metropolitan
+U296,408,Metropolitan
+U297,88,Micropolitan
+U298,229,Metropolitan
+U299,176,Metropolitan
+U300,113,Micropolitan
